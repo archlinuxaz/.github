@@ -4,7 +4,7 @@
 <svg
    version="1.0"
    width="600"
-   height="600"
+   height="200"
    id="svg2424"
    sodipodi:docname="archlinuxaz-logo-dark.svg"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
@@ -23,8 +23,8 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#505050"
      inkscape:zoom="0.98"
-     inkscape:cx="319.38775"
-     inkscape:cy="319.89796"
+     inkscape:cx="292.34694"
+     inkscape:cy="102.55102"
      inkscape:window-width="1920"
      inkscape:window-height="1052"
      inkscape:window-x="0"
@@ -93,7 +93,7 @@
        gradientTransform="matrix(0.749107,0,0,0.749107,-35.459862,91.44108)" />
   </defs>
   <g
-     transform="translate(-34.777313,-129.80241)"
+     transform="translate(-35.461568,-329.80241)"
      id="layer1">
     <g
        transform="matrix(0.8746356,0,0,0.8746356,18.479877,223.6902)"
@@ -153,7 +153,7 @@
         </g>
         <g
            id="text1"
-           style="font-weight:500;font-size:64.0267px;font-family:'Satoshi Variable';-inkscape-font-specification:'Satoshi Variable Medium';fill:#4d4d4d;stroke-width:1.14333;fill-opacity:1"
+           style="font-weight:500;font-size:64.0267px;font-family:'Satoshi Variable';-inkscape-font-specification:'Satoshi Variable Medium';fill:#4d4d4d;fill-opacity:1;stroke-width:1.14333"
            aria-label="AZ Community">
           <path
              style="font-weight:bold;-inkscape-font-specification:'Satoshi Variable Bold';fill:#4d4d4d;fill-opacity:1"
