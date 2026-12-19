@@ -14,3 +14,7 @@
     alt="Arch Linux AZ Logo"
   />
 </picture>
+
+An unofficial Arch Linux[^1] Community based in Azerbaijan!
+
+[^1]: The Arch Linux name and logo are recognized [trademarks](https://terms.archlinux.org/docs/trademark-policy/). Some rights reserved.
