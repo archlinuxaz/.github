@@ -17,4 +17,8 @@
 
 An unofficial Arch Linux[^1] Community based in Azerbaijan!
 
+Connect with community:
+
+- [Telegram](https://t.me/archlinuxaz)
+
 [^1]: The Arch Linux name and logo are recognized [trademarks](https://terms.archlinux.org/docs/trademark-policy/). Some rights reserved.
